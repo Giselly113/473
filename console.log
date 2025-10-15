@@ -1,0 +1,19 @@
+window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    console.log("✅ beforeinstallprompt disparado!");
+    deferredPrompt = e;
+
+    const btnInstall = document.getElementById('btnInstalar');
+    btnInstall.style.display = 'block';
+
+    btnInstall.onclick = async () => {
+        console.log("📲 Botão de instalar clicado");
+        btnInstall.style.display = 'none';
+        if (deferredPrompt) {
+            deferredPrompt.prompt();
+            const choice = await deferredPrompt.userChoice;
+            console.log("Resultado do prompt:", choice.outcome);
+            deferredPrompt = null;
+        }
+    }
+});

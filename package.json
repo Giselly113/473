@@ -1,0 +1,11 @@
+{
+  "name": "meu-pwa",
+  "version": "1.0.0",
+  "scripts": {
+    "pwa:init": "node scripts/initPWA.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.23.0",
+    "sharp": "^0.34.4"
+  }
+}

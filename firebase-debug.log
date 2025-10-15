@@ -1,0 +1,107 @@
+[debug] [2025-08-14T15:24:30.024Z] ----------------------------------------------------------------------
+[debug] [2025-08-14T15:24:30.026Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\giise\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2025-08-14T15:24:30.027Z] CLI Version:   13.31.0
+[debug] [2025-08-14T15:24:30.027Z] Platform:      win32
+[debug] [2025-08-14T15:24:30.027Z] Node Version:  v22.16.0
+[debug] [2025-08-14T15:24:30.027Z] Time:          Thu Aug 14 2025 12:24:30 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-08-14T15:24:30.027Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-14T15:24:30.033Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-14T15:24:30.033Z] > authorizing via signed-in user (giisellyrodriguess@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\giise\OneDrive\Documentos\potifolo\App GG
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-08-14T15:25:03.194Z] Checked if tokens are valid: true, expires at: 1755188022637
+[debug] [2025-08-14T15:25:03.218Z] Checked if tokens are valid: true, expires at: 1755188022637
+[debug] [2025-08-14T15:25:03.237Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-08-14T15:25:04.676Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-08-14T15:25:04.676Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2025-08-14T16:08:43.164Z] ----------------------------------------------------------------------
+[debug] [2025-08-14T16:08:43.180Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\giise\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-08-14T16:08:43.181Z] CLI Version:   13.31.0
+[debug] [2025-08-14T16:08:43.181Z] Platform:      win32
+[debug] [2025-08-14T16:08:43.181Z] Node Version:  v22.16.0
+[debug] [2025-08-14T16:08:43.181Z] Time:          Thu Aug 14 2025 13:08:43 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-08-14T16:08:43.181Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-14T16:08:43.190Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-14T16:08:43.190Z] > authorizing via signed-in user (giisellyrodriguess@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\giise\OneDrive\Documentos\potifolo\App GG
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-08-14T16:11:37.886Z] Checked if tokens are valid: true, expires at: 1755190890951
+[debug] [2025-08-14T16:11:37.901Z] Checked if tokens are valid: true, expires at: 1755190890951
+[debug] [2025-08-14T16:11:37.922Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-08-14T16:11:37.923Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"garimpatudo-c1d44","name":"garimpatudo-c1d44"}
+[debug] [2025-08-14T16:11:39.233Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 409
+[debug] [2025-08-14T16:11:39.235Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"error":{"code":409,"message":"Requested entity already exists","status":"ALREADY_EXISTS"}}
+[debug] [2025-08-14T16:11:39.250Z] FirebaseError: Request to https://cloudresourcemanager.googleapis.com/v1/projects had HTTP Error: 409, Requested entity already exists
+    at responseToError (C:\Users\giise\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:52:12)
+    at RetryOperation._fn (C:\Users\giise\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:312:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to create project because there is already a project with ID garimpatudo-c1d44. Please try again with a unique project ID.
+[debug] [2025-08-14T16:13:37.239Z] ----------------------------------------------------------------------
+[debug] [2025-08-14T16:13:37.248Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\giise\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-08-14T16:13:37.248Z] CLI Version:   13.31.0
+[debug] [2025-08-14T16:13:37.248Z] Platform:      win32
+[debug] [2025-08-14T16:13:37.248Z] Node Version:  v22.16.0
+[debug] [2025-08-14T16:13:37.255Z] Time:          Thu Aug 14 2025 13:13:37 GMT-0300 (Horário Padrão de Brasília)
+[debug] [2025-08-14T16:13:37.255Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-14T16:13:37.269Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-14T16:13:37.269Z] > authorizing via signed-in user (giisellyrodriguess@gmail.com)
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\giise\OneDrive\Documentos\potifolo\App GG
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] but for now we'll just set up a default project.
+[info] 
+[debug] [2025-08-14T16:13:58.917Z] Checked if tokens are valid: true, expires at: 1755190890951
+[debug] [2025-08-14T16:13:58.918Z] Checked if tokens are valid: true, expires at: 1755190890951
+[debug] [2025-08-14T16:13:58.919Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-08-14T16:14:00.026Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-08-14T16:14:00.026Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
